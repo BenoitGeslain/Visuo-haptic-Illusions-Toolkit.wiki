@@ -1,4 +1,5 @@
-[Home](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki)
+# [Home](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki)
+<font size=”1”>
 - [Related Work & Background](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Related-Work-&-Background)
 - [Get Started](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Get-Started)
 - [Architecture](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Architecture)
@@ -11,3 +12,4 @@
 - [User Input Module](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/User-Input)
 - [Calibration Module](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Calibration)
 - [Simulation Module](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Simulation)
+</font>
