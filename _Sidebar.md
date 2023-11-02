@@ -5,6 +5,7 @@
 
 [hi](https://hello.ca)
 </details>
+
 - ### [Architecture](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Architecture)
 - ### [Redirection Module](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Redirection)
   - [Body-Hand Redirection](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Body%E2%80%90Hand-Redirection)
