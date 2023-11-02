@@ -11,3 +11,4 @@
 - ### [User Input Module](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/User-Input)
 - ### [Calibration Module](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Calibration)
 - ### [Simulation Module](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Simulation)
+- ### [Contributing](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Contributing)
