@@ -1,11 +1,9 @@
 # [Home](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki)
 - ### [Related Work & Background](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Related-Work-&-Background)
 - ### [Get Started](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Get-Started)
-- ### <details><summary>[Tutorials](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Tutorials)</summary>
-
-[hi](https://hello.ca)
-</details>
-
+- ### [Tutorials](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Tutorials)
+  - #### [Add a technique to a scene]()
+  - #### [Create a new technique]()
 - ### [Architecture](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Architecture)
 - ### [Redirection Module](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Redirection)
   - [Body-Hand Redirection](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Body%E2%80%90Hand-Redirection)
