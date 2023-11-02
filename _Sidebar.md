@@ -7,6 +7,7 @@
   - [World Redirection](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/World-Rerdirection)
   - [Pseudo-haptic](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Pseudo%E2%80%90haptic)
   - [3D Interpolated](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/3D-Interpolated)
+- [Visualization Module](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Visualisation)
 - [User Input Module](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/User-Input)
 - [Calibration Module](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Calibration)
-- [Visualization Module](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Visualisation)
+- [Simulation Module](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Simulation)
