@@ -3,6 +3,8 @@
 
 In this wiki, you will find the general documentation of this toolkit and detailed explanations of every implemented techniques. Feel free to use the sidebar to navigate.
 
+| TODO: Banner
+
 This toolkit implements generally used visuo-haptic illusions including techniques from
 - [Hand Redirection](Body‐Hand-Redirection)
 - [World Redirection](World-Rerdirection)
