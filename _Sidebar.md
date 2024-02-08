@@ -7,7 +7,7 @@
 - ### [Architecture](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Architecture)
 - ### [Redirection Module](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Redirection)
   - [Body-Hand Redirection](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Body%E2%80%90Hand-Redirection)
-  - [World Redirection](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/World-Rerdirection)
+  - [World Redirection](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/World-Redirection)
   - [Pseudo-haptic](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Pseudo%E2%80%90haptic)
   - [3D Interpolated](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/3D-Interpolated)
 - ### [Visualization Module](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Visualisation)
