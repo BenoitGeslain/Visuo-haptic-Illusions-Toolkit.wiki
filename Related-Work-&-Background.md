@@ -10,5 +10,5 @@ _**TODO Expand list**_
 - [Redirected Walking Toolkit](https://github.com/USC-ICT-MxR/RDWT) (forks: [OpenRDW](https://github.com/yaoling1997/OpenRDW), [OpenRDW 2](https://github.com/omegafantasy/OpenRDW2).
 - [Hand Redirection Toolkit](https://github.com/AndreZenner/hand-redirection-toolkit)
 - Interhaptics Haptics SDK
-- VR Questionnaire Toolkit
+- [VR Questionnaire Toolkit](https://github.com/MartinFk/VRQuestionnaireToolkit)
 - Unity Experiment Framework
