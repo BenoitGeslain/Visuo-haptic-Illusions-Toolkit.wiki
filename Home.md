@@ -7,8 +7,8 @@ In this wiki, you will find the general documentation of this toolkit and detail
 
 This toolkit implements visuo-haptic illusions including techniques from
 - [Hand Redirection (or Body redirection)](Body‐Hand-Redirection)
+  - [Pseudo Haptic](Pseudo‐haptic)
 - [World Redirection](World-Redirection)
-- [Pseudo Haptic](Pseudo‐haptic)
 - [3D Interpolation](3D-Interpolated)
 
 The Visuo-haptic Illusions Toolkit provides API access and Unity interfaces to the scene attributes, the techniques and their parameters. It also provides visualization tools tailored for each technique, reach and walking simulation tools and logging/analysis tools.
