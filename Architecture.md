@@ -4,7 +4,7 @@
 | Translate figure
 
 This toolkit contains 5 main modules:
-* [User Input](): This module helps to forward user input to the toolkit. It contains scripts and tools for various VR SDKs (Unity OpenXR and SteamVR)
+* [User Input](): For forwarding user input to the toolkit. It contains scripts and tools for various VR SDKs (Unity OpenXR and SteamVR)
 * [Calibration](Calibration): For positioning the virtual environment so that it coincides with its physical counterpart.
 * [Redirection](Redirection): Contains the implementations of visuo-haptic techniques and sufficient structure to apply the redirection to a user.
 * [Visualization](Visualization): For checking that techniques work as intended and demonstrating them to participants that are not immersed in VR.
