@@ -1,6 +1,7 @@
 # [Home](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki)
 - ### [Related Work & Background](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Related-Work-&-Background)
 - ### [Get Started](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Get-Started)
+  - [Importing the Toolkit inside Unity](Importing-Toolkit-Locally)
 - ### [Tutorials](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki/Tutorials)
   - [Add a technique to a scene]()
   - [Create a new technique]()
