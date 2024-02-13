@@ -9,4 +9,4 @@ This module contains the implementation of all techniques included in this toolk
 - [World Redirection](World-Redirection)
 - [3D Interpolation](3D-Interpolated)
 
-For an exhaustive list, see section [List of techniques](Redirection).
+For exhaustive lists, see each category page.
