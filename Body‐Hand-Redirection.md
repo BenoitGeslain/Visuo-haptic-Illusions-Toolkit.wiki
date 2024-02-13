@@ -19,3 +19,10 @@ where the technique-dependent parameter $\alpha$ converges to $1$ as the user's 
 * Body warping: $\frac{\overrightarrow{OT_r} \cdot \overrightarrow{OH_r}}{|OT_r|^2}$, clamped to $(0,1)$;
 * Sparse haptic: $\frac{|OH_r|}{|OH_r| + |H_rT_r|}$;
 * Polynomial redirection: $f(|H_rT_r|)$, where $f$ is a degree-2 polynomial.
+
+##  Pseudo-haptic
+
+The following pseudo-haptic effects are also implemented.
+
+* The swamp illusion of Lécuyer et al. Within a set square domain, the user's hand movements are slowed down by a constant ratio, suggesting a milieu that resists movement.
+* The pseudo-haptic weight effect of Samad et al. Gains applied to the user's hand movements suggest that the hand is accelerated downwards by a virtual weight.
