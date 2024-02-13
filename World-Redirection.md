@@ -9,8 +9,8 @@ World redirection manipulates the virtual environment around the user, usually s
 The following strategies are available to World Redirection users.
 
 * no steering. The user is not redirected.
-* steering to a center. The user is redirected towards a fixed location (the first given target).
-* steering to an orbit. The user is redirected towards a circular orbit centered at the first given target [REF].
+* steering towards a center. The user is redirected towards a fixed location (the first given target).
+* steering towards an orbit. The user is redirected towards a circular orbit centered at the first given target [REF].
 * steering towards multiple targets. At all times, the active target is the closest to the user.
 * steering in a given direction. [THIS DOES NOT CURRENTLY SEEM RIGHT.]
 
