@@ -9,7 +9,7 @@
 - ### [Calibration Module](Calibration)
 - ### [Redirection Module](Redirection)
   - [Body-Hand Redirection](Body%E2%80%90Hand-Redirection)
-     - [Pseudo-haptic](Body‐Hand Redirection#pseudo-haptic)
+     - [Pseudo-haptic](Body%E2%80%90Hand-Redirection#pseudo-haptic)
   - [World Redirection](World-Redirection)
   - [3D Interpolation](3D-Interpolation)
 - ### [Visualization Module](Visualisation)
