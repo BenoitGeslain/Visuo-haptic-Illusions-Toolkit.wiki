@@ -1,1 +1,21 @@
 # Body-Hand Redirection
+
+The following approaches to hand redirection are implemented.
+
+* Translational shift, by Han et al.
+* Interpolated reach, by Han et al.
+* Body warping, by Azmandian et al.
+* Sparse haptic, by Cheng et al.
+* Polynomial redirection, by Geslain et al.
+
+In either of this approaches, a certain amount of redirection is applied to the real hand position to obtain the virtual hand position. Said redirection is a fraction of the real-to-virtual target distance, or in vector terms:
+```math
+\overrightarrow{H_{r}H_{v}} = \alpha \cdot \overrightarrow{T_r T_v},$$
+```
+where the technique-dependent parameter $\alpha$ converges to $1$ as the user's hand reaches its actual target. Namely, $\alpha$ is defined as follows:
+
+* Translational shift:  $1$;
+* Interpolated reach: $\max \left(1 - \frac {|H_rT_r|} {|OT_r| + \beta}, 0\right)$;
+* Body warping: $\frac{\overrightarrow{OT_r} \cdot \overrightarrow{OH_r}}{|OT_r|^2}$, clamped to $(0,1)$;
+* Sparse haptic: $\frac{|OH_r|}{|OH_r| + |H_rT_r|}$;
+* Polynomial redirection: $f(|H_rT_r|)$, where $f$ is a degree-2 polynomial.
