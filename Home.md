@@ -7,7 +7,7 @@ This Wiki contains the general documentation of this toolkit and explanations of
 
 This toolkit implements visuo-haptic illusions including techniques from
 - [Hand Redirection (or Body redirection)](Body‐Hand-Redirection)
-  - [Pseudo Haptic](Pseudo‐haptic)
+  - [Pseudo-Haptics](Pseudo‐haptic)
 - [World Redirection](World-Redirection)
 - [3D Interpolation](3D-Interpolation)
 
