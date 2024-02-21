@@ -3,7 +3,7 @@
 | TODO: Add Simulation module to image + text
 | Translate figure
 
-This toolkit contains 5 main modules:
+This toolkit contains 6 main modules:
 * [User Input](): For forwarding user input to the toolkit. It contains scripts and tools for various VR SDKs (Unity OpenXR and SteamVR)
 * [Calibration](Calibration): For positioning the virtual environment so that it coincides with its physical counterpart.
 * [Redirection](Redirection): Contains the implementations of visuo-haptic techniques and sufficient structure to apply the redirection to a user.
