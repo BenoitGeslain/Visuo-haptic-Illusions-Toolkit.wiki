@@ -1,5 +1,3 @@
-# Contributing
-
 Contributions are very welcome! They can take the following forms:
 * Reporting a bug. Please create a new Issue at [the dedicated 'Issues' webpage](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/issues). It's very easy!
 * Requesting new features. This can also be done by [opening an Issue](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/issues).
