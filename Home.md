@@ -1,4 +1,4 @@
-# Welcome to the Visuo-haptic-Illusions-Toolkit wiki!
+# Welcome to the Visuo-haptic Illusions Toolkit wiki!
 
 
 This Wiki contains the general documentation of this toolkit and explanations of all implemented techniques. Feel free to use the sidebar to navigate.
