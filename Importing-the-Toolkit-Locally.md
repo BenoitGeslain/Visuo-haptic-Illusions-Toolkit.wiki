@@ -1,6 +1,6 @@
 # Importing the Toolkit Locally
 
-There are two ways to import this toolkit: adding the [Unity Package for the Asset Store](TBD) or cloning this repository.
+There are two ways to import this toolkit: adding the [Unity Package for the Asset Store](TBD) (UNDER CONSTRUCTION) or cloning this repository.
 
  ## Unity Package (Recommended)
 Visit the [Asset Store page](TBA), add it to your assets and import it in Unity. You will also need to import the dependencies in your project and set it up accordingly. They are the desired VR SDK (OpenXR, Meta XR...).
