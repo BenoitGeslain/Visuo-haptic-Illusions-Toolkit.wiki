@@ -7,4 +7,8 @@ There are 2 dependencies included as DLLs in this Unity package : CsvHelper and 
 Once done, you can launch one of the Toolkit demos located under `/Assets/Visuo-Haptic Toolkit/Sample Scenes/`. See [this page](TBA) for an explanation of what these scenes do and how to use them.
 
 ## Cloning this repository
+Clone this repository using your favourite git tool. For example, from the command line:
+```
+git clone https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit.git
+```
 After cloning, you can launch the Unity project (`/Visuo-haptic Toolkit/` from the root of the repository). Unity will install the VR SDK dependencies automatically. The project should work out-of-the-box and is configured for the Meta XR SDK.
