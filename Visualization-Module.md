@@ -1,0 +1,3 @@
+This module comprises visualization tools for understanding, testing and debugging visuo-haptic illusions, as well as demonstrating them to an audience. Real and virtual environments are pictured jointly. 
+
+To come: Moreover, for body redirection techniques, a line displayed to the experiment and audience but not to the immersed user indicates the applied amount of hand redirection and the maximal redirection, i.e. the distance between targets. Colour coding indicates whether these values are within the empirically-determined detection thresholds.
