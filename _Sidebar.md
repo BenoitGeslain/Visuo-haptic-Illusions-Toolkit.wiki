@@ -13,6 +13,7 @@
      - [Pseudo-haptic](Body%E2%80%90Hand-Redirection#pseudo-haptic)
   - [World Redirection](World-Redirection)
   - [3D Interpolation](3D-Interpolation)
+- ### [Logging Module](Logging-Module)
 - ### [Visualization Module](Visualisation)
 - ### [Simulation Module](Simulation)
 - ### [Contributing](Contributing)
