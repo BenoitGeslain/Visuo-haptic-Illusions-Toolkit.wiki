@@ -6,7 +6,7 @@ There are 2 dependencies included as DLLs in this Unity package : CsvHelper and 
 
 Once done, you can launch one of the Toolkit demos located under `/Assets/Visuo-Haptic Toolkit/Sample Scenes/`. See [this page](TBA) for an explanation of what these scenes do and how to use them.
 
-## Cloning this repository
+# Cloning this repository
 Clone this repository using your favourite git tool. For example, from the command line:
 ```
 git clone https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit.git
