@@ -1,5 +1,3 @@
-# Body-Hand Redirection
-
 The following approaches to hand redirection are implemented.
 
 * Translational shift, by Han et al.
@@ -20,7 +18,7 @@ where the technique-dependent parameter $\alpha$ converges to $1$ as the user's 
 * Sparse haptic: $\frac{|OH_r|}{|OH_r| + |H_rT_r|}$;
 * Polynomial redirection: $f(|H_rT_r|)$, where $f$ is a degree-2 polynomial.
 
-##  Pseudo-haptic
+#  Pseudo-haptic
 
 The following pseudo-haptic effects are also implemented.
 
