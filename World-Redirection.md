@@ -18,8 +18,14 @@ The following strategies are available to World Redirection users.
 
 Once a direction is chosen, a redirection technique can be applied. Implemented techniques include:
 
-* the three redirection components in Razzaque et al. (constant rotational redirection over time, rotational redirection proportional to the user's rotational amplitude, rotational redirection proportional to the curvature radius of the user's spatial trajectory).
-* methods for aggregating the above-mentioned components, including (weighted) summation, maximization, or any other $\mathbf R^3 \to \mathbf R$ function.
+* the three redirection components in Razzaque et al., which are:
+    - a constant rotational redirection over time,
+    - rotational redirection proportional to the user's rotational amplitude. Rotations towards the target direction (resp. away from it) are amplified (resp. attenuated) by constant multiplicative factors.
+    - rotational redirection proportional to the curvature radius of the user's spatial trajectory.
+* methods for combining the above-mentioned components, including 
+    - summation, possibly with ad-hoc weights for each component,
+    - maximization (only the largest component by absolute value is taken into account),
+    - any other $\mathbf R^3 \to \mathbf R$ function given programmatically.
 * translational scaling (Steinicke et al.). Constant gains are applied to real user movements.
 * world warping (Azmandian et al.). A gain is applied to the user's head rotation.
 * tools for resetting the redirection or applying none.
