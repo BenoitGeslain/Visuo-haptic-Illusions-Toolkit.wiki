@@ -1,5 +1,3 @@
-# Redirection
-
 This module contains the implementation of all techniques included in this toolkit. 
 
 ## Categories of implemented illusions
