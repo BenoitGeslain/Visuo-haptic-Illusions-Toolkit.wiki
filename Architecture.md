@@ -8,7 +8,7 @@ This toolkit contains 6 main modules:
 * [Calibration](Calibration): For positioning the virtual environment so that it coincides with its physical counterpart.
 * [Redirection](Redirection): Contains the implementations of visuo-haptic techniques and sufficient structure to apply the redirection to a user.
 * [Visualization](Visualization): For checking that techniques work as intended and demonstrating them to participants that are not immersed in VR.
-* [Logging](Logging): This module uses the [CsvHelper](https://joshclose.github.io/CsvHelper/) .NET library to log the content of the scene class. By default, it logs the user's hands and head position and orientation, the techniques parameters among other attributes.
+* [Logging](Logging): This module contains utilities for logging the contents of the scene class. By default, it logs the user's hands and head position and orientation, the techniques parameters among other attributes.
 * [Simulation](Simulation): For simulating users' hand and body movement.
 
 The figure below illustrates the toolkit architecture and the different interactions between modules.
