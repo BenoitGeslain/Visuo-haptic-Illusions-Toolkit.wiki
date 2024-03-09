@@ -6,7 +6,9 @@ The following approaches to hand redirection are implemented.
 * Sparse haptic, by Cheng et al.
 * Polynomial redirection, by Geslain et al.
 
-In either of this approaches, a certain amount of redirection is applied to the real hand position to obtain the virtual hand position. Said redirection is a fraction of the real-to-virtual target distance, or in vector terms:
+In either of this approaches, real and virtual targets are defined prior to the experiment. The user's hand (or other tracked body part) is then redirected as it approaches the targets.
+
+That is, a certain amount of redirection is applied to the real hand position to obtain the virtual hand position. Said redirection is a fraction of the real-to-virtual target distance, or in vector terms:
 ```math
 \overrightarrow{H_{r}H_{v}} = \alpha \cdot \overrightarrow{T_r T_v},$$
 ```
