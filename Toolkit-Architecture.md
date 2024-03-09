@@ -1,5 +1,3 @@
-# Architecture
-
 | TODO: Add Simulation module to image + text
 | Translate figure
 
