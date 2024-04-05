@@ -23,7 +23,10 @@ Simply add a row of physical limb in the "User Limbs" variable of the main compo
 We cover Two SDKs here : the Meta XR and OpenXR. You should be able to adapt what we describe here for other SDKs.
 
 #### Meta XR
-We set all our examples using the hand tracking functionality described [here](https://developer.oculus.com/documentation/unity/unity-handtracking/). For hand redirection, to properly redirect the user's hands and have both a visual redirection and collisions, you need to assign 2 GameObjects for each physical hand. The physical hand is tracked by the OVRCameraRig/TrackingSpace/RightHandAnchor, the visual hand location is set by OVRCameraRig/OVRInteraction/OVRHands/(Left|Right)Hand/HandVisuals(Left|Right)/OVR(Left|Right)HandVisual/OculusHand_(L|R) and the collisions use OVRCameraRig/TrackingSpace/(Left|Right)HandAnchor/OVRHandPrefab.
+We set all our examples using the hand tracking functionality described [here](https://developer.oculus.com/documentation/unity/unity-handtracking/). For hand redirection, to properly redirect the user's hands and have both a visual redirection and collisions, you need to assign 2 GameObjects for each physical hand.
+- The physical hand is tracked by the OVRCameraRig/TrackingSpace/RightHandAnchor,
+- the visual hand location is set by OVRCameraRig/OVRInteraction/OVRHands/(Left|Right)Hand/HandVisuals(Left|Right)/OVR(Left|Right)HandVisual/OculusHand_(L|R),
+- the collisions use OVRCameraRig/TrackingSpace/(Left|Right)HandAnchor/OVRHandPrefab.
 For world redirection, setting up the hands is essential but you also need to set the physical and virtual head. The physical head is OVRCameraRig/TrackingSpace/CenterEyeAnchor and the virtual head can be any regular Unity camera. Note that you cannot disable the camera component attached to CenterEyeAnchor since the SDK will reenable it on Play Mode. A quick hack consists in changing the display output of this camera from 1 to 8 for example.
 
 #### OpenXR
