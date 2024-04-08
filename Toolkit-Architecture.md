@@ -11,4 +11,4 @@ This toolkit contains 6 main modules:
 
 The figure below illustrates the toolkit architecture and the different interactions between modules.
 
-<img src="https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/blob/main/wiki/architecture.png" alt="A figure showing the modules User Input, Calibration, Redirection, Visualization and Logging" width="800"/>
+<img width="650" alt="architecture" src="https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/assets/16785465/dc47472a-ef75-4075-8c61-3df7b20b5595">
