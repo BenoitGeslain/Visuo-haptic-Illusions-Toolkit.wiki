@@ -1,10 +1,10 @@
 The following approaches to hand redirection are implemented.
 
-* Translational shift, by Han et al.
-* Interpolated reach, by Han et al.
-* Body warping, by Azmandian et al.
-* Sparse haptic, by Cheng et al.
-* Polynomial redirection, by Geslain et al.
+* [Translational shift, by Han et al.](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1Han2018TranslationalShift.html)
+* [Interpolated reach, by Han et al.](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1Han2018InterpolatedReach.html)
+* [Body warping, by Azmandian et al.](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1Azmandian2016Body.html)
+* [Sparse haptic, by Cheng et al.](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1Cheng2017Sparse.html)
+* [Polynomial redirection, by Geslain et al.](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1Geslain2022Polynom.html)
 
 In either of these approaches, real and virtual targets are defined prior to the experiment, however, they can be changed during play mode, Be sure that the user is not being redirected when changing target to avoid instant redirection, see [IsRedirecting() function](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1BodyRedirection.html#a96bd6454a761c45bfa6b1df668a02554). The user's hand (or other tracked body part) is then redirected as it approaches the targets.
 
