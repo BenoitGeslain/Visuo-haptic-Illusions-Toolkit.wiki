@@ -6,7 +6,7 @@ The following approaches to hand redirection are implemented.
 * Sparse haptic, by Cheng et al.
 * Polynomial redirection, by Geslain et al.
 
-In either of these approaches, real and virtual targets are defined prior to the experiment. The user's hand (or other tracked body part) is then redirected as it approaches the targets.
+In either of these approaches, real and virtual targets are defined prior to the experiment, however, they can be changed during play mode, Be sure that the user is not being redirected when changing target to avoid instant redirection, see [IsRedirecting() function](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1BodyRedirection.html#a96bd6454a761c45bfa6b1df668a02554). The user's hand (or other tracked body part) is then redirected as it approaches the targets.
 
 That is, a certain amount of redirection is applied to the real hand position to obtain the virtual hand position. Said redirection is a fraction of the real-to-virtual target distance, or in vector terms:
 ```math
@@ -20,9 +20,11 @@ where the technique-dependent parameter $\alpha$ converges to $1$ as the user's 
 * Sparse haptic: $\frac{|OH_r|}{|OH_r| + |H_rT_r|}$;
 * Polynomial redirection: $f(|H_rT_r|)$, where $f$ is a degree-2 polynomial.
 
+
+
 #  Pseudo-haptic
 
 The following pseudo-haptic effects are also implemented.
 
-* The swamp illusion of Lécuyer et al. Within a set square domain, the user's hand movements are slowed down by a constant ratio, suggesting a milieu that resists movement.
+* The swamp illusion of Lécuyer et al. Within a set square domain, the user's hand movements are slowed/accelerated down by a constant ratio, suggesting a milieu that resists/encourages movement.
 * The pseudo-haptic weight effect of Samad et al. Gains applied to the user's hand movements suggest that the hand is accelerated downwards by a virtual weight.
