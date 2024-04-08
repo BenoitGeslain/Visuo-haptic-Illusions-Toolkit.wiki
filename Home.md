@@ -9,5 +9,8 @@ The categories of visuo-haptic illusions implemented by the Visuo-haptic Illusio
 
 The Visuo-haptic Illusions Toolkit provides API access and Unity interfaces to the scene attributes, the techniques and their parameters. It also provides visualization tools tailored for each technique, reach and walking simulation tools and logging/analysis tools.
 
-<!--- This work is the subject of a publication in the Proceedings of the 35th International Francophone Conference on Human-Computer Interaction (IHM'24) --->
-<!--- ![The header of the paper published in IHM 2024 found here: XXX](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/blob/main/wiki/PaperHeader.png) --->
+This work was the subject of a publication in the Proceedings of the 35th International Francophone Conference on Human-Computer Interaction (IHM'24).
+
+![PaperHeader](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/assets/16785465/382ca2db-10c9-4930-b5b9-36d60ef67726)
+
+
