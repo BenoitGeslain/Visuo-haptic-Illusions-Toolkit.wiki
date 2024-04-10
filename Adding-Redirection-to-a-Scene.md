@@ -9,7 +9,7 @@ You should get a hierarchy like the following.
 ## Populating the Prefabs
 From there, you need to drag and drop the user limb data (always necessary even if you are using a world redirection technique), select a redirection technique and a numerical parameters object (either the provided one or your own).
 
-You should see more variables being shown below the parameters. They are the relevant object information (for example, physical and virtual targets for hand redirection) and the technique parameters that are used for the technique you selected. Here is an example using the "Toolkit Body Redirection" prefab and the Meta XR "OVRCameraRig".
+You should see more variables being shown below the parameters. They are the relevant object information (for example, physical and virtual targets for hand redirection) and the technique parameters for the selected technique. Here is an example using the "Toolkit Body Redirection" prefab and the Meta XR `OVRCameraRig`.
 
 ![image](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/assets/16785465/0e47c780-7088-4854-9055-0e670fdab289)
 
