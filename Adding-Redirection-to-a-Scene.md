@@ -1,7 +1,7 @@
 This page describes how to set up a redirection illusion in Unity using the prefabs we provided and set it up to work with different VR SDKs.
 
 ## Importing Prefabs
-Go to the prefabs folder of the toolkit ([/Assets/Visuo-haptic Toolkit/Prefabs](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/tree/main/Visuo-haptic%20Toolkit/Assets/Visuo-Haptic%20Toolkit/Prefabs)). From the Redirection folder, drag the suitable redirection prefab onto your scene. Import the prefab from your VR provider. In our case, we will use the OVRCameraRig from Meta XR with [hand tracking](https://developer.oculus.com/documentation/unity/unity-handtracking/).
+Go to the prefabs folder of the Toolkit ([/Assets/Visuo-haptic Toolkit/Prefabs](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/tree/main/Visuo-haptic%20Toolkit/Assets/Visuo-Haptic%20Toolkit/Prefabs)). From the Redirection folder, drag the suitable redirection prefab onto your scene. Import the prefab from your VR provider. In our case, we will use the OVRCameraRig from Meta XR with [hand tracking](https://developer.oculus.com/documentation/unity/unity-handtracking/).
 You should get a hierarchy like the following.
 
 ![Screenshot 2024-04-05 113555](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/assets/16785465/585e3913-3177-4a5e-825d-a7bbee648e6c)
