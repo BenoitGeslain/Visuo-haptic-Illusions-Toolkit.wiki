@@ -1,6 +1,6 @@
 # [Home](https://github.com/BenoitGeslain/Visuo-haptic-Illusions-Toolkit/wiki)
 - ### [Related Work & Background](Related-Work-&-Background)
-- ### [Get Started](Get-Started)
+- ### Get Started
   - [Importing the Toolkit inside Unity](Importing-the-Toolkit-Locally)
   - [Adding redirection to a scene](Adding-Redirection-to-a-Scene)
   - [Create a new technique](Create-a-New-Technique)
