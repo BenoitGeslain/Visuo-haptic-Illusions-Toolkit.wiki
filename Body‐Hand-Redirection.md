@@ -30,3 +30,7 @@ The following pseudo-haptic effects are also implemented.
 
 * The [swamp illusion of Lécuyer et al.](https://doi.org/10.1109/VR.2000.840369) Within a set square domain, the user's hand movements are slowed/accelerated down by a constant ratio, suggesting a milieu that resists/encourages movement.
 * The [pseudo-haptic weight effect of Samad et al.](https://doi.org/10.1145/3290605.3300550) Gains applied to the user's hand movements suggest that the hand is accelerated downwards by a virtual weight.
+
+## 3D Interpolation
+
+[Work in progress on Redirected Touching (Kohli)]
