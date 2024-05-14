@@ -1,10 +1,12 @@
+#  Hand Redirection
+
 The following approaches to hand redirection are implemented.
 
-* [Translational shift, by Han et al.](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1Han2018TranslationalShift.html)
-* [Interpolated reach, by Han et al.](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1Han2018InterpolatedReach.html)
-* [Body warping, by Azmandian et al.](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1Azmandian2016Body.html)
-* [Sparse haptic, by Cheng et al.](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1Cheng2017Sparse.html)
-* [Polynomial redirection, by Geslain et al.](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1Geslain2022Polynom.html)
+* [Translational shift, by Han et al.](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1Han2018TranslationalShift.html), ([paper](https://doi.org/10.1109/TVCG.2018.2794659))
+* [Interpolated reach, by Han et al.](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1Han2018InterpolatedReach.html), ([paper](https://doi.org/10.1109/TVCG.2018.2794659))
+* [Body warping, by Azmandian et al.](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1Azmandian2016Body.html), ([paper](https://doi.org/10.1145/2858036.2858226))
+* [Sparse haptic, by Cheng et al.](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1Cheng2017Sparse.html), ([paper](http://doi.acm.org/10.1145/3025453.3025753))
+* [Polynomial redirection, by Geslain et al.](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1Geslain2022Polynom.html), ([paper](https://doi.org/10.1145/237091.237102))
 
 In either of these approaches, real and virtual targets are defined prior to the experiment, however, they can be changed during play mode, Be sure that the user is not being redirected when changing target to avoid instant redirection, see [IsRedirecting() function](https://benoitgeslain.github.io/Visuo-haptic-Illusions-Toolkit/classVHToolkit_1_1Redirection_1_1BodyRedirection_1_1BodyRedirection.html#a96bd6454a761c45bfa6b1df668a02554). The user's hand (or other tracked body part) is then redirected as it approaches the targets.
 
@@ -22,9 +24,9 @@ where the technique-dependent parameter $\alpha$ converges to $1$ as the user's 
 
 
 
-#  Pseudo-haptic
+##  Pseudo-haptic
 
 The following pseudo-haptic effects are also implemented.
 
-* The swamp illusion of Lécuyer et al. Within a set square domain, the user's hand movements are slowed/accelerated down by a constant ratio, suggesting a milieu that resists/encourages movement.
-* The pseudo-haptic weight effect of Samad et al. Gains applied to the user's hand movements suggest that the hand is accelerated downwards by a virtual weight.
+* The [swamp illusion of Lécuyer et al.](https://doi.org/10.1109/VR.2000.840369) Within a set square domain, the user's hand movements are slowed/accelerated down by a constant ratio, suggesting a milieu that resists/encourages movement.
+* The [pseudo-haptic weight effect of Samad et al.](https://doi.org/10.1145/3290605.3300550) Gains applied to the user's hand movements suggest that the hand is accelerated downwards by a virtual weight.
